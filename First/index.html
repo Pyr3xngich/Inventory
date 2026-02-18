@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Book Inventory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Library Book Inventory</h1>
+
+    <!-- Summary Section -->
+    <div class="summary">
+        <div>
+            <div class="number total" id="total-titles">3</div>
+            <div class="label">Unique Titles</div>
+        </div>
+        <div>
+            <div class="number available" id="total-stock">15</div>
+            <div class="label">Total Copies</div>
+        </div>
+        <div>
+            <div class="number available" id="in-stock-titles">3</div>
+            <div class="label">In Stock</div>
+        </div>
+        <div>
+            <div class="number checked-out" id="out-of-stock-titles">0</div>
+            <div class="label">Out of Stock</div>
+        </div>
+    </div>
+    
+    <section id="inventory">
+        <h2>Book Inventory</h2>
+        <table id="books-table">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Stock</th>
+                </tr>
+            </thead>
+            <tbody id="books-body">
+                <!-- Will be populated by JS -->
+            </tbody>
+        </table>
+    </section>
+    
+    <section id="add-book">
+        <h2>Add New Book / Update Stock</h2>
+        <form id="add-book-form">
+            <label for="title">Book Title:</label>
+            <input type="text" id="title" name="title" required placeholder="e.g. The Great Gatsby">
+
+            <label for="stock">Number of Copies in Stock:</label>
+            <input type="number" id="stock" name="stock" min="0" required value="1">
+
+            <button type="submit">Add / Update Book</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
